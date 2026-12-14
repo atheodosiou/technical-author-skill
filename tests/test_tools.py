@@ -60,3 +60,15 @@ class ValidationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NativeEvalTests(unittest.TestCase):
+    def test_generated_cases_match_fixtures(self):
+        from native_evals import generate, variants
+        cases = [{"id": "a", "prompt": "Review", "expected": {"mode": "review", "must": ["X"], "mustNot": ["Y"]}}]
+        self.assertEqual([c["id"] for c in variants(cases)], ["a", "explicit-a"])
+        with tempfile.TemporaryDirectory() as d:
+            generate(cases, Path(d))
+            for name in ("a", "explicit-a"):
+                self.assertIn("MUST NOT:\n- Y", (Path(d) / name / "graders" / "criteria.md").read_text(encoding="utf-8"))
+                self.assertTrue((Path(d) / name / "prompt.md").read_text(encoding="utf-8").strip().endswith("Review"))
