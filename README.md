@@ -66,7 +66,7 @@ public closeout. Formal targeted UAT, independent blind holdout validation and
 cross-agent compatibility are not established. Treat generated claims, citations,
 code and editorial judgments as material for author review, not guarantees.
 
-See the [published beta and full limitations](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2).
+The full limitations are listed in the published v0.7.2 beta release notes in the project repository.
 
 ## Privacy and intended audience
 
@@ -79,9 +79,8 @@ continue to apply.
 
 This directory export uses the exact canonical skill from published tag v0.7.2.
 Repository development tools and tests are excluded from this installable bundle.
-The canonical source is maintained in the
-[project repository](https://github.com/atheodosiou/technical-author-skill).
-Use [GitHub Issues](https://github.com/atheodosiou/technical-author-skill/issues)
-for non-sensitive support requests; share only minimal synthetic reproductions.
+The canonical source is maintained in the technical-author-skill project
+repository on GitHub (see the repository field of the plugin manifest).
+Use the repository's issue tracker for non-sensitive support requests; share only minimal synthetic reproductions.
 The included LICENSE contains the MIT terms. Directory availability depends on
 Anthropic's review and publication process; acceptance is not claimed here.
