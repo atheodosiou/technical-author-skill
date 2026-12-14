@@ -107,14 +107,20 @@ After extracting the plugin ZIP, launch Claude Code with the extracted root:
 claude --plugin-dir /absolute/path/to/technical-author
 ```
 
-Alternatively, use the custom catalog hosted in the repository, pinned to the release tag:
+The plugin is published in the Claude Directory. In Claude Code, install it with:
+
+```text
+/plugin install technical-author@anthropic-plugin-directory
+```
+
+This command-line install of v0.7.2 was checked on 2026-12-14; availability in the Claude apps and Cowork was not tested. Alternatively, use the custom catalog hosted in the repository, pinned to the release tag:
 
 ```text
 /plugin marketplace add atheodosiou/technical-author-skill#{{tag}}
 /plugin install technical-author@technical-author-marketplace
 ```
 
-This catalog is hosted in the project repository; it is **not** an Anthropic official directory listing. Pinning the tag keeps this source version; omitting it follows the default branch. These commands follow the official [plugin installation](https://code.claude.com/docs/en/plugins/install) and [marketplace hosting](https://code.claude.com/docs/en/plugins/host-marketplace) guides. They are documented paths, not a runtime compatibility result.
+This catalog is hosted in the project repository; it is separate from the Claude Directory listing above. Pinning the tag keeps this source version; omitting it follows the default branch. These commands follow the official [plugin installation](https://code.claude.com/docs/en/plugins/install) and [marketplace hosting](https://code.claude.com/docs/en/plugins/host-marketplace) guides. They are documented paths, not a runtime compatibility result.
 
 ## From source
 

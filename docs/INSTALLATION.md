@@ -98,6 +98,15 @@ standalone skill directory. No dedicated Codex/Cursor plugin manifest is require
 for standalone folder installation; portable plugin support does not establish a
 successful installation in any specific client.
 
+The plugin is published in the Claude Directory. In Claude Code:
+
+```text
+/plugin install technical-author@anthropic-plugin-directory
+```
+
+This command-line install of v0.7.2 was checked on 2026-12-14; the Claude apps and
+Cowork were not tested.
+
 The repository also contains a custom Claude catalog. For users choosing that
 route, the documented session commands can pin it to the published source tag:
 
