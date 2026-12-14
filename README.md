@@ -80,7 +80,7 @@ continue to apply.
 This directory export uses the exact canonical skill from published tag v0.7.2.
 Repository development tools and tests are excluded from this installable bundle.
 The canonical source is maintained in the technical-author-skill project
-repository on GitHub (see the repository field of the plugin manifest).
+repository on GitHub.
 Use the repository's issue tracker for non-sensitive support requests; share only minimal synthetic reproductions.
 The included LICENSE contains the MIT terms. Directory availability depends on
 Anthropic's review and publication process; acceptance is not claimed here.

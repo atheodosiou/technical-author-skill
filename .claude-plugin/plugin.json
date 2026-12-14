@@ -1,9 +1,11 @@
 {
   "name": "technical-author",
+  "displayName": "Technical Author",
   "description": "Technical writing, author voice, fact-checking and editorial workflows.",
   "version": "0.7.2",
   "author": {
-    "name": "Anastasios Theodosiou"
+    "name": "Anastasios Theodosiou",
+    "url": "https://anastasios.theodosiou.me"
   },
   "homepage": "https://atheodosiou.github.io/technical-author-skill/",
   "repository": "https://github.com/atheodosiou/technical-author-skill",
@@ -19,5 +21,8 @@
     "engineering-blog"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://atheodosiou.github.io/technical-author-skill/docs/privacy-policy/"
+  "documentationUrl": "https://atheodosiou.github.io/technical-author-skill/docs/",
+  "supportUrl": "https://github.com/atheodosiou/technical-author-skill/issues",
+  "privacyPolicyUrl": "https://atheodosiou.github.io/technical-author-skill/docs/privacy-policy/",
+  "termsOfServiceUrl": "https://atheodosiou.github.io/technical-author-skill/docs/terms/"
 }
