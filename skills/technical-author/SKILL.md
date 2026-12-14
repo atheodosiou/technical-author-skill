@@ -2,7 +2,7 @@
 name: technical-author
 description: Use when the user asks to check, review, or improve technical writing, even if they do not name this skill. Fact-check claims and verify citations or references in an article draft; review code examples in a tutorial or post; humanize or edit a draft; capture the author's writing style from samples; give a devil's advocate critique of an argument; judge whether a draft is ready to publish. Also outlines, researches, and drafts technical articles, engineering blog posts, tutorials, and architecture explainers while preserving the author's voice and intent.
 metadata:
-  version: "0.7.2"
+  version: "0.7.3"
 ---
 
 # Technical Author

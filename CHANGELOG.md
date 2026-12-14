@@ -4,6 +4,14 @@ This records the published beta and earlier development checkpoints. Earlier
 checkpoint headings do not imply historical public releases or tags.
 
 ## Unreleased
+- Native `claude plugin eval` cases in `evals/native/` with first recorded results (see `evals/README.md`).
+
+## 0.7.3 Beta — 2026-12-14
+- Skill `description` reworded so review and editing requests (fact-check, citations, code review, humanize, voice, devil's advocate, publication readiness) load the skill without naming it. In a local check on 13 requests, in-scope loading rose from 9 of 30 to 19 of 20 runs; out-of-scope stayed at 0 (small sample). The skill body is unchanged from 0.7.2.
+- Same version published in the Claude Directory bundle (`directory/claude-0.7.2` branch, version 0.7.3).
+- GitHub pre-release with standalone and plugin ZIPs and `SHA256SUMS`.
+
+### Unreleased, carried over
 - Project website and documentation at https://atheodosiou.github.io/technical-author-skill/.
 - Listed on skills.sh; installation command documented.
 - Published in the Claude Directory on 2026-12-14 from the `directory/claude-0.7.2` bundle (v0.7.2, commit c16bcc0).

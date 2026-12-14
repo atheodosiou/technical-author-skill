@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "technical-author",
   "description": "Technical writing, author voice, fact-checking and editorial workflows.",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "author": { "name": "Anastasios Theodosiou" },
   "repository": "https://github.com/atheodosiou/technical-author-skill",
   "license": "MIT"

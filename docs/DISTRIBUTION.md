@@ -2,7 +2,7 @@
 
 Specification review: **2026-11-30**; Claude installation commands reviewed
 **2026-12-01**. The maintainer approved the limited
-[0.7.2 GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2),
+[0.7.3 GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.3),
 now published with both ZIPs and checksums. No plugin was installed or directory
 submission performed by this workflow. The maintainer later published a separate
 Claude Directory bundle (see the channel checklist). The [release controls](RELEASE-GATE.md)
@@ -12,9 +12,9 @@ retain separate approval for further publication actions.
 
 `skills/technical-author/` remains the only source of writing instructions,
 references and templates. Distribution work leaves that entire tree unchanged.
-The version remains **0.7.2**; published tag `v0.7.2` points to commit
-`716dee40f018d6000078179299fa9b009beab3a6`. No canonical instructions were changed
-for distribution.
+The current version is **0.7.3**. It differs from **0.7.2** (tag `v0.7.2`, commit
+`716dee40f018d6000078179299fa9b009beab3a6`) only in the reworded skill
+`description`; the skill body is unchanged.
 
 | File | Purpose |
 |---|---|
@@ -60,8 +60,8 @@ archive. Tooling, tests, evaluation records, documentation and unrelated files
 are excluded from both archives. An allowlist cannot detect private information
 placed inside an allowed file; inspect actual contents before sharing.
 
-The published assets use the names `technical-author-0.7.2-beta-skill.zip` and
-`technical-author-0.7.2-beta-plugin.zip`. They are the approved copies of these
+The published assets use the names `technical-author-0.7.3-beta-skill.zip` and
+`technical-author-0.7.3-beta-plugin.zip`. They are the approved copies of these
 preview builds. GitHub asset digests match the local approved files, including
 `SHA256SUMS`; see [downloads and exact checksums](INSTALLATION.md#download-and-verify).
 
@@ -81,7 +81,7 @@ For host discovery and behavioral checks, use [installation](INSTALLATION.md),
 
 | Channel | Prepared here | Still required before public distribution |
 |---|---|---|
-| GitHub | 0.7.2 beta published with two ZIPs, MIT, checksums and scoped notes; asset digests verified | Separate approval for later releases or stable claims. |
+| GitHub | 0.7.3 beta published with two ZIPs, MIT, checksums and scoped notes; asset digests verified | Separate approval for later releases or stable claims. |
 | Claude Code custom marketplace | Local manifest and root-relative catalog | Installed CLI validation and isolated install/discovery/behavior tests; authorization before remote marketplace promotion. |
 | Codex standalone / portable plugin | Canonical folder and portable manifest | Recorded host/version-specific discovery and behavior evidence; no install performed. |
 | Cursor | Canonical skill retained | Current client format and runtime verification; no Cursor adapter, submission or compatibility claim. |

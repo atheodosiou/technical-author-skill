@@ -1,6 +1,6 @@
-# Install Technical Author 0.7.2 beta
+# Install Technical Author 0.7.3 beta
 
-The [GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2) is published. Choose skills.sh, a standalone skill or a plugin package below. Python is optional developer tooling, not required to read/install the skill instructions. Preliminary Claude Code use and the completed pilot have been reported; formal UAT and cross-agent runtime validation remain incomplete. See [validation status](VALIDATION-STATUS.md).
+The [GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.3) is published. Choose skills.sh, a standalone skill or a plugin package below. Python is optional developer tooling, not required to read/install the skill instructions. Preliminary Claude Code use and the completed pilot have been reported; formal UAT and cross-agent runtime validation remain incomplete. See [validation status](VALIDATION-STATUS.md).
 
 ## Install with skills.sh
 
@@ -11,7 +11,7 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 ```
 
 The CLI fetches the skill from this GitHub repository rather than the release
-assets, so it is not pinned to `v0.7.2` and not covered by `SHA256SUMS`. For the
+assets, so it is not pinned to `v0.7.3` and not covered by `SHA256SUMS`. For the
 exact checksummed release, use the ZIPs below. skills.sh is a third-party
 directory whose [documentation](https://skills.sh/docs) describes installation
 telemetry for rankings; it is not an official Anthropic, OpenAI or
@@ -23,9 +23,9 @@ to avoid duplicate discovery.
 
 | Asset | Use |
 |---|---|
-| [Standalone ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) | Extract `technical-author/` and copy the whole folder into a supported skill location. |
-| [Portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-plugin.zip) | Extract `technical-author/`; this is the plugin root, containing `plugin.json` and `skills/`. |
-| [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) | Checksums for both ZIPs. |
+| [Standalone ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.3/technical-author-0.7.3-beta-skill.zip) | Extract `technical-author/` and copy the whole folder into a supported skill location. |
+| [Portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.3/technical-author-0.7.3-beta-plugin.zip) | Extract `technical-author/`; this is the plugin root, containing `plugin.json` and `skills/`. |
+| [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.3/SHA256SUMS) | Checksums for both ZIPs. |
 
 The standalone package has `SKILL.md` directly inside `technical-author/`; the
 plugin package has it at `technical-author/skills/technical-author/SKILL.md`.
@@ -37,8 +37,8 @@ commands below. If downloading only one ZIP, compare that file's SHA-256 with it
 line in `SHA256SUMS`; a missing second ZIP is not a checksum match.
 
 ```text
-94c66a40472ea10055c12d2afa1c35390c3d69fdc0ea908fa5a30ceba34ae52d  technical-author-0.7.2-beta-skill.zip
-f15912e2008d0349f8b2d980027b3cbbf44b18bbb3398579d065e53af558a748  technical-author-0.7.2-beta-plugin.zip
+5704b70e83b8efd7525446026e6abd8c3b1e2e452c7743a5779608e877e79eca  technical-author-0.7.3-beta-skill.zip
+21ffb3a5e25f194947146f0e5f07b959bec755ffcba1fb85138a7330db307864  technical-author-0.7.3-beta-plugin.zip
 ```
 
 On Linux, run `sha256sum -c SHA256SUMS`; on macOS, use
@@ -111,7 +111,7 @@ The repository also contains a custom Claude catalog. For users choosing that
 route, the documented session commands can pin it to the published source tag:
 
 ```text
-/plugin marketplace add atheodosiou/technical-author-skill#v0.7.2
+/plugin marketplace add atheodosiou/technical-author-skill#v0.7.3
 /plugin install technical-author@technical-author-marketplace
 ```
 
