@@ -23,6 +23,17 @@ Results are judgments by a small LLM judge over 3 runs per case: indicative, not
 | Natural request | 0.62 | 0.71 | 0 of 24 runs |
 | Explicit "Use the technical-author skill" | 0.92 | 0.67 | 24 of 24 runs |
 
-- The skill did not load on any natural request in these headless runs, so those scores are the baseline within noise. The skill description may need to match everyday phrasing better; this is the main finding.
-- When named, the skill loads every time and the pass rate rises, mostly on `code-static` (static vs executed), `rewrite-qualified` and `route-research`. `gate` and the remaining cases were already handled well without it.
-- Only 8 of the 63 fixtures are ported so far. The without-plugin arm is also told to use a skill it does not have, so part of the explicit gap measures instruction-following.
+- The skill did not load on any of the 8 natural fixture prompts, so those scores are the baseline within noise. Those prompts are short and some may be outside the skill's scope, so this alone does not show a problem.
+- When named, the skill loads every time and the pass rate rises (0.92 vs 0.67). With 3 runs per case, one run moves a case by 0.33, so treat per-case differences as noise; the without-plugin arm is also told to use a skill it does not have.
+- Only 8 of the 63 fixtures are ported.
+
+### Loading without being named (13 realistic requests, 3 runs each, about $2)
+
+`realistic-in-*` are 10 self-contained requests in the skill's scope, `realistic-out-*` are 3 unrelated requests. Run them with `--case 'realistic-*' --ablation none`.
+
+| Requests | Skill loaded |
+|---|---|
+| In scope (10) | 9 of 30 runs |
+| Out of scope (3) | 0 of 9 runs |
+
+Results were the same on every run of a prompt. It loaded for writing new material (outline, tutorial, architecture explainer) and did not load for reviewing or editing (fact-check, citations, code review, humanize, voice, devil's advocate, publish readiness), although the description already names those tasks. It never loaded on unrelated requests. So the skill under-triggers on review and editing requests in this headless setup; why is not established, and 10 prompts are a small sample.

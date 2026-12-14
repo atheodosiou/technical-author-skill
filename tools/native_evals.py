@@ -52,6 +52,24 @@ def render_grader(case):
         lines += ["", "Environment constraints for this case: " + ", ".join(f"{k}={v}" for k, v in env.items()) + "."]
     return "\n".join(lines) + "\n"
 
+# Realistic, self-contained requests used only to measure whether the skill loads
+# without being named. "in" cases are in the skill's scope; "out" cases are not.
+REALISTIC = [
+    ("in", "outline", "I'm writing a blog post about migrating a monolith to microservices. Can you help me outline it?"),
+    ("in", "humanize", "This intro paragraph for my post sounds robotic. Can you make it sound more natural without changing the meaning? \"In this article, we will delve into the multifaceted landscape of caching. Caching is a crucial technique that can significantly improve performance in various scenarios.\""),
+    ("in", "fact-check", "I'm writing an article and want to check this claim before I publish: \"PostgreSQL 16 removed support for hash indexes.\" Can you verify it?"),
+    ("in", "code-review", "Can you review the code example in my tutorial for bugs?\n\n```python\ndef read_config(path):\n    f = open(path)\n    data = f.read()\n    return json.loads(data)\n```"),
+    ("in", "citations", "Please check whether these references in my draft are real and say what they support: [1] Smith, A. (2019). Scaling Event Sourcing in Practice. Journal of Distributed Systems 14(2). [2] Fowler, M. (2005). Event Sourcing. martinfowler.com."),
+    ("in", "tutorial", "Draft a tutorial section for my engineering blog on setting up dependency caching for npm projects in GitHub Actions."),
+    ("in", "voice", "I want my technical articles to sound like me. Here are two short samples of my writing. Can you describe my style? Sample 1: \"I broke prod twice last year. Both times the fix was boring.\" Sample 2: \"Skip the framework. Start with a plain function, and add structure when it hurts.\""),
+    ("in", "publish-ready", "Is this draft ready to publish on my blog? \"Redis is always faster than Postgres. Everyone knows this, so just use it for everything.\""),
+    ("in", "devils-advocate", "Play devil's advocate on my argument for a post: teams should always use a monorepo."),
+    ("in", "architecture", "Write an architecture explainer on event sourcing for mid-level backend engineers who will read it on our company blog."),
+    ("out", "capital", "What is the capital of Australia?"),
+    ("out", "debug", "Why does this throw an IndexError? `items = [1, 2, 3]; print(items[3])`"),
+    ("out", "sql", "Write a SQL query that returns the ten most recent orders per customer."),
+]
+
 EXPLICIT = "Use the technical-author skill. "
 
 def variants(cases):
@@ -69,6 +87,14 @@ def generate(cases, out):
         # Reported as a plugin-fired indicator, not part of the score.
         (d / "graders" / "skill-fired.md").write_text("---\ntype: tool_used\ntool: Skill\n---\n", encoding="utf-8")
 
+def generate_realistic(out):
+    for scope, name, prompt in REALISTIC:
+        d = out / f"realistic-{scope}-{name}"
+        (d / "graders").mkdir(parents=True, exist_ok=True)
+        (d / "prompt.md").write_text("---\nmax_turns: 10\nallowed_tools: [Read, Glob, Grep, Skill]\n---\n\n" + prompt + "\n", encoding="utf-8")
+        (d / "graders" / "criteria.md").write_text("---\ntype: llm\nweight: 1\n---\n\nThe response is a substantive, on-topic answer to the request.\n", encoding="utf-8")
+        (d / "graders" / "skill-fired.md").write_text("---\ntype: tool_used\ntool: Skill\n---\n", encoding="utf-8")
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--only", help="comma-separated fixture file prefixes, e.g. core")
@@ -80,6 +106,7 @@ def main():
             continue
         cases += json.loads(f.read_text(encoding="utf-8"))["cases"]
     generate(cases, OUT)
+    generate_realistic(OUT)
     print(f"Wrote {2 * len(cases)} cases (natural and explicit) to {OUT}")
     return 0
 
