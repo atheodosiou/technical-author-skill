@@ -19,8 +19,9 @@ guarantee of host enforcement.
 
 For directory review: this user-requested profile workflow is disclosed explicitly
 so reviewers can assess it against the directory's user-profile provisions. We do
-not claim that technical validation establishes policy eligibility. The canonical
-skill is unchanged from the published beta.
+not claim that technical validation establishes policy eligibility. The skill
+body is unchanged from the published beta; version 0.7.3 only rewords the skill
+description so that review and editing requests load it more reliably.
 
 ## What you can do
 
@@ -77,7 +78,8 @@ continue to apply.
 
 ## Source, support and license
 
-This directory export uses the exact canonical skill from published tag v0.7.2.
+This directory export uses the canonical skill from published tag v0.7.2 with a
+reworded description (version 0.7.3).
 Repository development tools and tests are excluded from this installable bundle.
 The canonical source is maintained in the technical-author-skill project
 repository on GitHub.
