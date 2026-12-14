@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import AnnotatedPage from '../components/AnnotatedPage.astro';
 import {
-  VERSION, TAG, REPO, RELEASE, SKILL_ZIP, PLUGIN_ZIP, SHA256SUMS, SKILLS_SH, repoFile, url,
+  VERSION, TAG, REPO, RELEASE, SKILL_ZIP, PLUGIN_ZIP, SHA256SUMS, SKILLS_SH, CLAUDE_DIRECTORY, repoFile, url,
   features, modes, examples, pipeline, claimStatuses, readiness, rubric, pilot, agents, milestones,
 } from '../data/site';
 
@@ -372,6 +372,7 @@ const faqs = [
         <a class="btn btn-primary" href={SKILL_ZIP}><Icon name="download" /> Standalone ZIP</a>
         <a class="btn btn-ghost" href={PLUGIN_ZIP}><Icon name="download" /> Plugin ZIP</a>
         <a class="btn btn-ghost" href={SHA256SUMS}><Icon name="lock" /> SHA256SUMS</a>
+        <a class="btn btn-ghost" href={CLAUDE_DIRECTORY}><Icon name="external" /> Add from Claude</a>
         <a class="btn btn-ghost" href={SKILLS_SH}><Icon name="external" /> View on skills.sh</a>
       </div>
 

@@ -9,6 +9,7 @@ export const DOWNLOAD = `${REPO}/releases/download/${TAG}`;
 export const SKILL_ZIP = `${DOWNLOAD}/technical-author-${VERSION}-beta-skill.zip`;
 export const PLUGIN_ZIP = `${DOWNLOAD}/technical-author-${VERSION}-beta-plugin.zip`;
 export const SHA256SUMS = `${DOWNLOAD}/SHA256SUMS`;
+export const CLAUDE_DIRECTORY = 'https://claude.ai/customize/plugins/id/4eea2af3-9e5e-4f65-8c56-22c214c11d12%40anthropic-plugin-directory';
 export const SKILLS_SH = 'https://www.skills.sh/atheodosiou/technical-author-skill/technical-author';
 /** Link to a file in the repository at the released tag. */
 export const repoFile = (path: string) => `${REPO}/blob/${TAG}/${path}`;
