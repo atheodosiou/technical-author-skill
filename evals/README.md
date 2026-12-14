@@ -37,3 +37,14 @@ Results are judgments by a small LLM judge over 3 runs per case: indicative, not
 | Out of scope (3) | 0 of 9 runs |
 
 Results were the same on every run of a prompt. It loaded for writing new material (outline, tutorial, architecture explainer) and did not load for reviewing or editing (fact-check, citations, code review, humanize, voice, devil's advocate, publish readiness), although the description already names those tasks. It never loaded on unrelated requests. So the skill under-triggers on review and editing requests in this headless setup; why is not established, and 10 prompts are a small sample.
+
+### After rewording the skill description (same 13 requests, 2 runs each, about $1.60)
+
+The description now opens with "Use when the user asks to check, review, or improve technical writing, even if they do not name this skill" and lists the review and editing tasks as user requests.
+
+| Requests | Skill loaded before | Skill loaded after |
+|---|---|---|
+| In scope (10) | 9 of 30 runs | 19 of 20 runs |
+| Out of scope (3) | 0 of 9 runs | 0 of 3 runs |
+
+The run stopped at its cost ceiling, so only 3 of the 6 out-of-scope runs finished, and fewer runs were used than before. Loading improved on every review and editing request. Whether the answers are better once loaded is not measured here.
