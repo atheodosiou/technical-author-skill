@@ -33,8 +33,10 @@ shasum -a 256 -c SHA256SUMS
   {
     id: 'plugin',
     label: 'Claude Code plugin',
-    intro: 'Use the repository’s own catalog, pinned to the release tag. It is hosted in this repository, not in an official directory.',
-    code: `/plugin marketplace add atheodosiou/technical-author-skill#${TAG}
+    intro: 'Install from the Claude Directory. The second pair of lines is the repository’s own catalog, pinned to the release tag, as an alternative.',
+    code: `/plugin install technical-author@anthropic-plugin-directory
+
+/plugin marketplace add atheodosiou/technical-author-skill#${TAG}
 /plugin install technical-author@technical-author-marketplace`,
     lang: 'text',
   },

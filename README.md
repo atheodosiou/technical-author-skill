@@ -34,7 +34,13 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 
 **Checksummed release ZIP:** download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS), verify, and copy `technical-author/` into your agent's skill folder (for example `.claude/skills/technical-author`).
 
-**Claude Code plugin** (this repository's own catalog, pinned to the tag):
+**Claude Directory** (published 2026-12-14; verified with a command-line install of v0.7.2):
+
+```text
+/plugin install technical-author@anthropic-plugin-directory
+```
+
+**Claude Code plugin from this repository's own catalog** (pinned to the tag):
 
 ```text
 /plugin marketplace add atheodosiou/technical-author-skill#v0.7.2
