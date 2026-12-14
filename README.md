@@ -20,7 +20,7 @@ An agent-agnostic [Agent Skill](https://agentskills.io/specification) for engine
 
 **Documentation and install guide: [atheodosiou.github.io/technical-author-skill](https://atheodosiou.github.io/technical-author-skill/)**
 
-> **Early beta 0.7.2.** Listed on skills.sh; submitted to the Claude Directory and **in review**. Claude Code has had preliminary manual testing; Codex and Cursor are not tested. Formal acceptance testing and cross-agent compatibility are not established. See [status and limitations](https://atheodosiou.github.io/technical-author-skill/docs/roadmap/).
+> **Early beta 0.7.2.** Listed on skills.sh and published in the Claude Directory (live since 2026-12-14). Claude Code has had preliminary manual testing; Codex and Cursor are not tested. Formal acceptance testing and cross-agent compatibility are not established. See [status and limitations](https://atheodosiou.github.io/technical-author-skill/docs/roadmap/).
 
 ## Install
 

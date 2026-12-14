@@ -4,8 +4,8 @@ Specification review: **2026-11-30**; Claude installation commands reviewed
 **2026-12-01**. The maintainer approved the limited
 [0.7.2 GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2),
 now published with both ZIPs and checksums. No plugin was installed or directory
-submission performed by this workflow. The maintainer later submitted a separate
-Claude Directory bundle, which is in review (see the channel checklist). The [release controls](RELEASE-GATE.md)
+submission performed by this workflow. The maintainer later published a separate
+Claude Directory bundle (see the channel checklist). The [release controls](RELEASE-GATE.md)
 retain separate approval for further publication actions.
 
 ## One canonical skill
@@ -86,7 +86,7 @@ For host discovery and behavioral checks, use [installation](INSTALLATION.md),
 | Codex standalone / portable plugin | Canonical folder and portable manifest | Recorded host/version-specific discovery and behavior evidence; no install performed. |
 | Cursor | Canonical skill retained | Current client format and runtime verification; no Cursor adapter, submission or compatibility claim. |
 | skills.sh | Listed at [skills.sh/atheodosiou/technical-author-skill/technical-author](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author) from the existing `skills/technical-author/SKILL.md` layout (checked 2026-12-01); install command documented in [installation](INSTALLATION.md#install-with-skillssh) | Recorded CLI install and discovery test per host. The CLI installs from the repository, not the checksummed release assets. Its documentation describes installation telemetry driving rankings. |
-| Claude Directory | Submitted by the maintainer from the separate `directory/claude-0.7.2` bundle branch (unchanged 0.7.2 skill, icon and [privacy notice](https://github.com/atheodosiou/technical-author-skill/blob/directory/claude-0.7.2/PRIVACY.md)); **in review** as of 2026-12-01 | Directory review outcome. No acceptance is claimed. Keep the bundle branch, which hosts the submitted privacy-policy URL. |
+| Claude Directory | **Published** on 2026-12-14 from the separate `directory/claude-0.7.2` bundle branch (unchanged 0.7.2 skill, icon, privacy notice and README; commit c16bcc0). Auto-publish is on, so a passing commit to that branch can go live without review | Directory text policy rejected web addresses, install steps and commands in bundle files, and URLs hidden in image metadata (for example in `icon.png`); keep the bundle free of them. Keep the bundle branch, which is the published source. |
 | OpenAI or Cursor public directories | Requirements research only | Separate approval and current submission checks; no submission performed or acceptance claimed. |
 
 ### Deferred submission decisions
