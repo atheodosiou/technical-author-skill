@@ -32,7 +32,7 @@ class DistributionTests(unittest.TestCase):
         self.assertEqual(distribution.validate(self.root)["name"], "technical-author")
 
     def test_metadata_drift(self):
-        for key, value in (("version", "0.7.3"), ("description", "Changed"), ("license", "Apache-2.0")):
+        for key, value in (("version", "9.9.9"), ("description", "Changed"), ("license", "Apache-2.0")):
             with self.subTest(key=key):
                 path = self.root / "plugin.json"
                 original = path.read_bytes()
@@ -44,7 +44,7 @@ class DistributionTests(unittest.TestCase):
 
     def test_skill_version_drift(self):
         for name in ("plugin.json", ".claude-plugin/plugin.json"):
-            self.change(name, "version", "0.7.3")
+            self.change(name, "version", "9.9.9")
         with self.assertRaisesRegex(ValueError, "Skill and plugin"):
             distribution.validate(self.root)
 

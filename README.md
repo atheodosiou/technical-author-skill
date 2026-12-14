@@ -10,7 +10,7 @@
   </a>
 </p>
 
-[![Beta 0.7.2](https://img.shields.io/badge/status-beta%200.7.2-orange)](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2)
+[![Beta 0.7.3](https://img.shields.io/badge/status-beta%200.7.3-orange)](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.3)
 [![Website](https://img.shields.io/badge/website-docs%20%26%20install-a63a22)](https://atheodosiou.github.io/technical-author-skill/)
 [![Claude Directory](https://img.shields.io/badge/Claude-directory-d97757)](https://claude.ai/customize/plugins/id/4eea2af3-9e5e-4f65-8c56-22c214c11d12%40anthropic-plugin-directory)
 [![skills.sh](https://img.shields.io/badge/skills.sh-listed-1c1b1f)](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author)
@@ -21,7 +21,7 @@ An agent-agnostic [Agent Skill](https://agentskills.io/specification) for engine
 
 **Documentation and install guide: [atheodosiou.github.io/technical-author-skill](https://atheodosiou.github.io/technical-author-skill/)**
 
-> **Early beta 0.7.2.** Listed on skills.sh and published in the Claude Directory (live since 2026-12-14). Claude Code has had preliminary manual testing; Codex and Cursor are not tested. Formal acceptance testing and cross-agent compatibility are not established. See [status and limitations](https://atheodosiou.github.io/technical-author-skill/docs/roadmap/).
+> **Early beta 0.7.3.** Listed on skills.sh and published in the Claude Directory (live since 2026-12-14). Claude Code has had preliminary manual testing; Codex and Cursor are not tested. Formal acceptance testing and cross-agent compatibility are not established. See [status and limitations](https://atheodosiou.github.io/technical-author-skill/docs/roadmap/).
 
 ## Install
 
@@ -33,7 +33,7 @@ Pick **one** method.
 npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
 ```
 
-**Checksummed release ZIP:** download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS), verify, and copy `technical-author/` into your agent's skill folder (for example `.claude/skills/technical-author`).
+**Checksummed release ZIP:** download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.3/technical-author-0.7.3-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.3/SHA256SUMS), verify, and copy `technical-author/` into your agent's skill folder (for example `.claude/skills/technical-author`).
 
 **Claude Directory** (published 2026-12-14; [open the listing](https://claude.ai/customize/plugins/id/4eea2af3-9e5e-4f65-8c56-22c214c11d12%40anthropic-plugin-directory); verified with a command-line install of v0.7.2):
 
@@ -44,7 +44,7 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 **Claude Code plugin from this repository's own catalog** (pinned to the tag):
 
 ```text
-/plugin marketplace add atheodosiou/technical-author-skill#v0.7.2
+/plugin marketplace add atheodosiou/technical-author-skill#v0.7.3
 /plugin install technical-author@technical-author-marketplace
 ```
 

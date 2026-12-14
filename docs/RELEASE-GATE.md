@@ -19,6 +19,14 @@ into passed checks. Formal targeted UAT and cross-agent runtime compatibility
 remain unestablished. The pilot is closed with findings; no new pilot or article
 correction cycle is requested by this publication record.
 
+## Approved and published: 0.7.3 GitHub beta
+
+On **2026-12-14** the maintainer explicitly approved a full 0.7.3 release (tag,
+GitHub pre-release, standalone and plugin ZIPs, `SHA256SUMS`). 0.7.3 differs from
+0.7.2 only in the reworded skill `description`; the skill body is unchanged. The
+release carries the same limitations as 0.7.2: formal targeted UAT and cross-agent
+runtime compatibility remain unestablished.
+
 ## Claude Directory: published
 
 The plugin was published in the Claude Directory on **2026-12-14** from the separate

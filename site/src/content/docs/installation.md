@@ -37,8 +37,8 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 The standalone package has `SKILL.md` directly inside `technical-author/`. The plugin package has it at `technical-author/skills/technical-author/SKILL.md`. Both archives include the MIT notice and the same canonical skill bytes.
 
 ```text
-94c66a40472ea10055c12d2afa1c35390c3d69fdc0ea908fa5a30ceba34ae52d  technical-author-0.7.2-beta-skill.zip
-f15912e2008d0349f8b2d980027b3cbbf44b18bbb3398579d065e53af558a748  technical-author-0.7.2-beta-plugin.zip
+5704b70e83b8efd7525446026e6abd8c3b1e2e452c7743a5779608e877e79eca  technical-author-0.7.3-beta-skill.zip
+21ffb3a5e25f194947146f0e5f07b959bec755ffcba1fb85138a7330db307864  technical-author-0.7.3-beta-plugin.zip
 ```
 
 Download both ZIPs and `SHA256SUMS` into one directory to use the commands below. If you download only one ZIP, compare that file's SHA-256 with its line in `SHA256SUMS`.
