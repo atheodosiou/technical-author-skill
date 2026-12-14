@@ -8,7 +8,6 @@
     "url": "https://anastasios.theodosiou.me"
   },
   "homepage": "https://atheodosiou.github.io/technical-author-skill/",
-  "repository": "https://github.com/atheodosiou/technical-author-skill",
   "license": "MIT",
   "keywords": [
     "technical-writing",
@@ -21,8 +20,5 @@
     "engineering-blog"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://atheodosiou.github.io/technical-author-skill/docs/",
-  "supportUrl": "https://github.com/atheodosiou/technical-author-skill/issues",
-  "privacyPolicyUrl": "https://atheodosiou.github.io/technical-author-skill/docs/privacy-policy/",
-  "termsOfServiceUrl": "https://atheodosiou.github.io/technical-author-skill/docs/terms/"
+  "privacyPolicyUrl": "https://atheodosiou.github.io/technical-author-skill/docs/privacy-policy/"
 }
