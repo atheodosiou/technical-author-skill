@@ -35,8 +35,7 @@ remote destination for this material.
 
 Claude and the Claude Directory process conversations, files and platform activity
 according to the terms, privacy policies, account type and settings that apply to
-your use. See [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy)
-and the applicable organizational agreement for business accounts. This notice
+your use. See Anthropic's Privacy Policy and the applicable organizational agreement for business accounts. This notice
 does not set or override a host's retention or training settings.
 
 ## Storage, retention and deletion
@@ -49,9 +48,9 @@ using the host's controls and applicable policies.
 
 ## Support and public GitHub content
 
-Support is provided through [GitHub Issues](https://github.com/atheodosiou/technical-author-skill/issues).
+Support is provided through the issue tracker of the project's GitHub repository.
 If you post an issue, the publisher can read what you submit there and GitHub
-processes it under its [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+processes it under its own Privacy Statement.
 The repository and its issues are public. Use minimal synthetic examples; do not
 post personal samples, profiles, credentials or sensitive drafts. Request a
 private reporting channel without including sensitive details when necessary.
