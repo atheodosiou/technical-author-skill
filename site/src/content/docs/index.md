@@ -15,7 +15,7 @@ A generic writing assistant can produce fluent prose. Fluency alone does not est
 - challenge assumptions;
 - improve the writing **without inventing personal experience**.
 
-> **Early beta {{version}}.** A GitHub pre-release is available, the skill is listed on skills.sh, and the plugin has been submitted to the Claude Directory, where it is still in review. Formal acceptance testing and cross-agent runtime compatibility are not established. No stable release or directory acceptance is claimed.
+> **Early beta {{version}}.** A GitHub pre-release is available, the skill is listed on skills.sh, and the plugin is published in the Claude Directory. Formal acceptance testing and cross-agent runtime compatibility are not established. No stable release is claimed.
 
 ## How it is built
 

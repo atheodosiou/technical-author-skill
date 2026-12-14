@@ -6,7 +6,7 @@ checkpoint headings do not imply historical public releases or tags.
 ## Unreleased
 - Project website and documentation at https://atheodosiou.github.io/technical-author-skill/.
 - Listed on skills.sh; installation command documented.
-- Claude Directory submission made from the `directory/claude-0.7.2` bundle; in review.
+- Published in the Claude Directory on 2026-12-14 from the `directory/claude-0.7.2` bundle (v0.7.2, commit c16bcc0).
 - Short README pointing to the website; the previous long-form README is kept as `README-REFERENCE.md`.
 - Public download, checksum and installation documentation for the published beta.
 - Formal UAT and cross-agent evidence remain incomplete; no repeat pilot campaign

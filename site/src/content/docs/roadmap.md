@@ -14,7 +14,7 @@ Technical Author is an early beta. The skill is designed for portability, but no
 | GitHub release | 0.7.2 beta pre-release published with standalone and plugin ZIPs and `SHA256SUMS`. |
 | skills.sh | [Listed](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author); installs from the repository. |
 | Claude Code custom catalog | Hosted in this repository; not an official directory. |
-| Claude Directory | Submitted by the maintainer; **in review**. No acceptance is claimed. |
+| Claude Directory | **Published** on 2026-12-14 (v0.7.2) from a separate bundle branch. Passing the directory checks is not a claim of formal validation. |
 | OpenAI, Cursor and other directories | Not submitted. |
 
 ## Milestones

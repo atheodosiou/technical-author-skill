@@ -19,14 +19,16 @@ into passed checks. Formal targeted UAT and cross-agent runtime compatibility
 remain unestablished. The pilot is closed with findings; no new pilot or article
 correction cycle is requested by this publication record.
 
-## Claude Directory submission: in review
+## Claude Directory: published
 
-The maintainer submitted the plugin to the Claude Directory from the separate
+The plugin was published in the Claude Directory on **2026-12-14** from the separate
 `directory/claude-0.7.2` bundle branch: the unchanged 0.7.2 canonical skill with a
-directory README, icon and [privacy notice](https://github.com/atheodosiou/technical-author-skill/blob/directory/claude-0.7.2/PRIVACY.md).
-As of **2026-12-01** the submission is **in review**. No directory acceptance is
-claimed. That branch is not meant to be merged into `main`, and it must be kept
-while the submitted privacy-policy URL points to it.
+directory README, icon and privacy notice (published commit c16bcc0). The first
+versions were refused automatically because bundle files contained web addresses and
+the icon embedded metadata with URLs and email addresses; the bundle now has none.
+Auto-publish is on for that branch, so a commit that passes the checks can go live
+without a reviewer. That branch is not meant to be merged into `main`, and it must
+be kept as the published source.
 
 ## Approval still required for other publication
 
