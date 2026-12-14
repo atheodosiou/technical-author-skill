@@ -12,6 +12,7 @@
 
 [![Beta 0.7.2](https://img.shields.io/badge/status-beta%200.7.2-orange)](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2)
 [![Website](https://img.shields.io/badge/website-docs%20%26%20install-a63a22)](https://atheodosiou.github.io/technical-author-skill/)
+[![Claude Directory](https://img.shields.io/badge/Claude-directory-d97757)](https://claude.ai/customize/plugins/id/4eea2af3-9e5e-4f65-8c56-22c214c11d12%40anthropic-plugin-directory)
 [![skills.sh](https://img.shields.io/badge/skills.sh-listed-1c1b1f)](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author)
 [![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -34,7 +35,7 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 
 **Checksummed release ZIP:** download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS), verify, and copy `technical-author/` into your agent's skill folder (for example `.claude/skills/technical-author`).
 
-**Claude Directory** (published 2026-12-14; verified with a command-line install of v0.7.2):
+**Claude Directory** (published 2026-12-14; [open the listing](https://claude.ai/customize/plugins/id/4eea2af3-9e5e-4f65-8c56-22c214c11d12%40anthropic-plugin-directory); verified with a command-line install of v0.7.2):
 
 ```text
 /plugin install technical-author@anthropic-plugin-directory
